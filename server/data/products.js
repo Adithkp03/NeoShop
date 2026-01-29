@@ -1,0 +1,136 @@
+const products = [
+    {
+        name: 'MX Master 4S Headphones',
+        image: '/prod-audio.png',
+        description:
+            'Experience pure silence with our next-gen active noise cancellation. The MX Master 4S features premium aluminum build, 40-hour battery life, and crystal clear spatial audio.',
+        brand: 'AudioTech',
+        category: 'Audio',
+        price: 349.99,
+        countInStock: 25,
+        rating: 4.8,
+        numReviews: 12,
+    },
+    {
+        name: 'Spectra Book Pro 14',
+        image: '/prod-laptop.png',
+        description:
+            'The ultimate creative powerhouse. Ultra-thin unibody design, pro-grade performance, and a stunning XDR display. Perfect for creators and professionals.',
+        brand: 'Spectra',
+        category: 'Computing',
+        price: 2499.99,
+        countInStock: 10,
+        rating: 4.9,
+        numReviews: 8,
+    },
+    {
+        name: 'Horizon Watch Ultra',
+        image: '/prod-watch.png',
+        description:
+            'Stay connected and healthy with the Horizon Watch Ultra. Titanium case, advanced health sensors, and a sapphire crystal display that lasts for days.',
+        brand: 'Horizon',
+        category: 'Wearables',
+        price: 799.99,
+        countInStock: 15,
+        rating: 4.7,
+        numReviews: 10,
+    },
+    {
+        name: 'Vision Pro Lite',
+        image: '/prod-vr.png',
+        description:
+            'Immerse yourself in new worlds with the Vision Pro Lite. Lightweight, wireless, and featuring 8K resolution per eye for unparalleled realism.',
+        brand: 'Vision',
+        category: 'VR/AR',
+        price: 1599.99,
+        countInStock: 5,
+        rating: 4.6,
+        numReviews: 4,
+    },
+    {
+        name: 'Lumix Mirrorless Camera',
+        image: '/prod-camera.png',
+        description:
+            'Capture life in 8K. The Lumix Mirrorless features a full-frame sensor in a compact body, perfect for street photography and vlogging.',
+        brand: 'Panasonic',
+        category: 'Electronics',
+        price: 1299.99,
+        countInStock: 8,
+        rating: 4.5,
+        numReviews: 6,
+    },
+    {
+        name: 'Echo Smart Speaker',
+        image: '/prod-speaker.png',
+        description:
+            'Room-filling sound in a beautiful package. Smart assistant built-in, multi-room audio support, and premium fabric finish.',
+        brand: 'Echo',
+        category: 'Audio',
+        price: 299.99,
+        countInStock: 0,
+        rating: 4.0,
+        numReviews: 3,
+    },
+    {
+        name: 'iPhone 15 Pro Max',
+        image: '/prod-iphone.png',
+        description:
+            'Titanium design. A17 Pro chip. The longest optical zoom in iPhone ever. And a customizable Action button.',
+        brand: 'Apple',
+        category: 'Smartphones',
+        price: 1199.99,
+        countInStock: 20,
+        rating: 4.9,
+        numReviews: 15,
+    },
+    {
+        name: 'Samsung Galaxy S24 Ultra',
+        image: '/prod-samsung.png',
+        description:
+            'Galaxy AI is here. Welcome to the era of mobile AI. With Circle to Search, Live Translate, and Note Assist.',
+        brand: 'Samsung',
+        category: 'Smartphones',
+        price: 1299.99,
+        countInStock: 18,
+        rating: 4.8,
+        numReviews: 10,
+    },
+    {
+        name: 'iPad Pro 13-inch',
+        image: '/prod-ipad.png',
+        description:
+            'The thinnest Apple product ever. Crushing performance with M4 chip. Ultra Retina XDR display.',
+        brand: 'Apple',
+        category: 'Tablets',
+        price: 1299.99,
+        countInStock: 12,
+        rating: 4.8,
+        numReviews: 9,
+    },
+    {
+        name: 'Sony WH-1000XM5',
+        image: '/prod-sony.png',
+        description:
+            'Industry-leading noise cancellation. Distraction-free listening. Exceptional sound quality and crystalline call quality.',
+        brand: 'Sony',
+        category: 'Audio',
+        price: 398.00,
+        countInStock: 30,
+        rating: 4.7,
+        numReviews: 25,
+    },
+    {
+        name: 'Logitech MX Master 3S',
+        image: '/prod-mouse.png',
+        description:
+            'An icon remastered. Feel every moment of your workflow with even more precision, tactility, and performance.',
+        brand: 'Logitech',
+        category: 'Accessories',
+        price: 99.99,
+        countInStock: 50,
+        rating: 4.9,
+        numReviews: 45,
+    },
+];
+
+module.exports = products;
